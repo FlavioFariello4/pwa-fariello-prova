@@ -1,0 +1,26 @@
+{
+  "background_color": "#ffffff",
+  "description": "ngrok is the fastest way to put anything on the internet with a single command.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "pyroligneous-overexpansively-felix.ngrok-free",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "pyroligneous-overexpansively-felix.ngrok-free",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://ngrok.com/assets/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
